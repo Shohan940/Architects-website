@@ -1,0 +1,146 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+/* Share holder */
+.btn-but{
+    padding: 20px 25px;
+    border-radius: 8px;
+    border: none;
+    color:white;
+    font-size: 18px;
+    background-color: darkorange;
+}
+/* .section-title{
+    font-size: 2.8rem;
+    font-weight: 700;
+} */
+
+.all-size,.leader-features{
+    display: flex;
+    justify-content: center;
+}
+.company-name p,.s-content p,.leader-features p ,.para{
+    font-size: 16px;
+    color: #d3d3d3;
+    margin:25px 0;
+}
+/* ......Header......... */
+header{
+    background-color: rgba(255, 144, 14, 0.1);
+}
+header nav{
+    max-width: 1400px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin: 0 auto;
+}
+nav h3{
+    font-size: 40px;
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+    gap: 50px;
+}
+.company-name{
+    text-align: center;
+    margin-top: 100px;
+}
+
+
+.bannar img{
+    max-width: 1400px;
+    width: 100%;
+    margin: 40px auto;
+}
+/* header section */
+@media screen and (max-width:576) {
+    header nav{
+        flex-direction: row-reverse;
+    }
+}
+
+/* main group 1 */
+main{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+.grope-one{
+    align-items: center;
+    margin-top: 80px;
+
+}
+
+.team-img{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:24px;
+}
+.s-content{
+    margin-left: 75px;
+}
+/* responsive group */
+@media screen and (max-width:576) {
+    .grope-one{
+        flex-direction: column;
+    }
+}
+
+/*  */
+.leader-features{
+    margin-top: 120px;
+    gap: 50px;
+    
+}
+.leader-features .cards{
+    margin-top: 20px;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 5px 10px 18px rgb(227, 214, 214);
+}
+.cards h4{
+    font-size: 24px;
+}
+/*  */
+.facts{
+    margin-top: 120px;
+    display: grid;
+    justify-content: center;
+    text-align: center;
+}
+.feedback{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 40px;
+}
+.fact-card{
+    height: 180px;
+    width: 200px;
+    border: 1px solid #FF900E;
+    border-radius: 5px;
+    text-align: center;
+    padding-top: 20px;
+    
+}
+.number{
+    font-size: 45px;
+    font-weight: 600;
+    color: rgb(94, 86, 86);
+}
+.s-p{
+    font-size: 20px;
+    font-weight: 600;
+    color: rgb(67, 62, 62);
+}
+
+/* footer section */
+footer{
+    text-align: center;
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #272424;
+    color:white;
+}
